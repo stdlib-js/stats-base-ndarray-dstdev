@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-11)
+## Unreleased (2026-11-28)
 
 <section class="features">
 
@@ -22,6 +22,7 @@
 
 <details>
 
+-   [`13e7daf`](https://github.com/stdlib-js/stdlib/commit/13e7dafbae9ec239220721db9b76bdfd00866308) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/dstdev` [(#16957)](https://github.com/stdlib-js/stdlib/pull/16957) _(by Suryansh Seth)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`e67a5aa`](https://github.com/stdlib-js/stdlib/commit/e67a5aad659d8f6623e4ab8ac94687a8586ea83a) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`c8a0043`](https://github.com/stdlib-js/stdlib/commit/c8a00437d3c5c7e516023a0297b65517260fc25c) - **docs:** fix description _(by Athan Reines)_
@@ -42,10 +43,11 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Suryansh Seth
 -   Ujjwal Verma
 
 </section>
